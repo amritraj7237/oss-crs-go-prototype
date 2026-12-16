@@ -84,4 +84,4 @@ bash /path/to/this/repo/scripts/replay.sh <image:tag> bmp <povs-dir>
 
 All five CVEs are public and fixed in GoBGP v4.4.0. Any new issue found with this code goes to the maintainers privately first.
 
-I used an AI coding assistant to help write scripts and text. I ran every experiment on my own machine, and every number here comes from those runs' logs and replay output.
+I used an AI assistant to help write scripts and edit this text; the measurements, decisions and PRs are mine, and I can explain any of them.
