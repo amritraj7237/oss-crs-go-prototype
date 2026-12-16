@@ -1,0 +1,7 @@
+homepage: "https://osrg.github.io/gobgp/"
+language: go
+main_repo: "https://github.com/osrg/gobgp"
+sanitizers:
+  - address
+fuzzing_engines:
+  - libfuzzer

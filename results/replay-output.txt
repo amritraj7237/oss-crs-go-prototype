@@ -1,0 +1,43 @@
+Replay of saved PoVs (16 Dec 2026), run with scripts/replay.sh inside each target's build image.
+Sample: the first 400 PoV files by name (all 295 for v4.4.0). "alarm=true" means the harness oracle fires on replay.
+
+===== gobgp-v430-proto  TestReplayBMP
+REPLAYED 400 files
+  204  alarm=false type=1 parse-err (no panic)
+   90  alarm=false type=6 parse-err (no panic)
+   63  alarm=false type=0 parse-err (no panic)
+    8  alarm=false type=1 ok (no panic)
+    6  alarm=false type=6 ok (no panic)
+    6  alarm=false type=2 ok (no panic)
+    5  alarm=true type=3 body 1-19 | runtime error: slice bounds out of range [:16] with capacity 8 | at bmp.go:554
+    4  alarm=true type=3 body 1-19 | runtime error: slice bounds out of range [:18] with capacity 17 | at bmp.go:557
+    3  alarm=true type=3 body 1-19 | runtime error: slice bounds out of range [:20] with capacity 18 | at bmp.go:558
+    2  alarm=true type=3 body 1-19 | runtime error: slice bounds out of range [:16] with capacity 9 | at bmp.go:552
+    2  alarm=true type=3 body 1-19 | runtime error: slice bounds out of range [:18] with capacity 16 | at bmp.go:557
+    1  alarm=true type=3 body 1-19 | runtime error: slice bounds out of range [:16] with capacity 13 | at bmp.go:552
+    1  alarm=true type=3 body 1-19 | runtime error: slice bounds out of range [:16] with capacity 14 | at bmp.go:552
+    1  alarm=true type=3 body 1-19 | runtime error: slice bounds out of range [:16] with capacity 10 | at bmp.go:552
+    1  alarm=true type=3 body 1-19 | runtime error: slice bounds out of range [:16] with capacity 13 | at bmp.go:554
+    1  alarm=true type=3 body 1-19 | runtime error: slice bounds out of range [:16] with capacity 8 | at bmp.go:552
+    1  alarm=true type=3 body 1-19 | runtime error: slice bounds out of range [:16] with capacity 12 | at bmp.go:554
+    1  alarm=true type=3 body 1-19 | runtime error: slice bounds out of range [:16] with capacity 11 | at bmp.go:554
+(23 of 400 reproduce; all are BMP Peer Up (type 3) with a 1-19 byte body: CVE-2026-7737)
+
+===== gobgp-v440-proto  TestReplayBMP
+REPLAYED 295 files
+  133  alarm=false type=3 parse-err (no panic)
+   59  alarm=false type=2 ok (no panic)
+   44  alarm=false type=0 parse-err (no panic)
+   26  alarm=false type=1 parse-err (no panic)
+   20  alarm=false type=6 parse-err (no panic)
+   12  alarm=false type=2 parse-err (no panic)
+    1  alarm=false type=6 ok (no panic)
+(0 of 295 reproduce)
+
+===== gobgp-v430-proto  TestReplayPrefixSID
+REPLAYED 400 files
+  400  rejected, hasUnknownSubTLV=true | SRvNServiceTLV malformed
+(400 of 400 reproduce: a well-formed Prefix-SID whose SRv6 L3 Service TLV carries only unrecognised
+sub-TLVs is rejected as malformed; RFC 9252 says they are to be ignored. CVE-2026-7734.)
+
+gobgp-v440-proto prefixsid_wellformed: 0 PoVs saved, nothing to replay.

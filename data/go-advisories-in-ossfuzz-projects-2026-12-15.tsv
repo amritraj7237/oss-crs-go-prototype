@@ -1,0 +1,242 @@
+date	project	ghsa	cve	severity	cwes	fuzzable	summary
+2026-12-03	moby	GHSA-6m9p-4h64-m6vh	CVE-2026-92542	medium	CWE-290,CWE-441	-	Moby allows unprivileged local users to inject frames into encrypted Swarm overlay network
+2026-12-01	openfga	GHSA-637h-v79h-mvqf	CVE-2026-137181	high	CWE-863	-	OpenFGA: Request timeouts can cause OpenFGA to grant unauthorized access
+2026-12-01	nats	GHSA-3g5q-cfh2-cq67	CVE-2026-58250	high	CWE-476	Y	NATS Server: Denial of service via repeated pre-authentication leafnode INFO messages
+2026-12-01	hugo	GHSA-r48v-r4vw-h9v8	-	medium	CWE-22	-	Hugo: Build-host file disclosure through path traversal in vendored module metadata
+2026-12-01	hugo	GHSA-4whp-jx7j-xvrm	-	medium	CWE-79	-	Hugo highlight wrapperClass option allows stored cross-site scripting
+2026-11-30	hugo	GHSA-r73q-gwx2-fpxm	-	medium	CWE-863	-	Hugo theme-defined module replacements bypass mount restrictions and widen the Node.js rea
+2026-11-24	go-dhcp	GHSA-jp3c-6v3g-mpxv	-	high	CWE-1284	-	github.com/insomniacslk/dhcp permits denial of service through a malformed IPv4 payload le
+2026-11-20	nats	GHSA-r72h-j7qq-v6qg	CVE-2026-58210	high	CWE-400	Y	NATS Server allows unauthenticated memory exhaustion through incomplete MQTT CONNECT packe
+2026-11-20	nats	GHSA-p957-7v2w-g93g	CVE-2026-58208	medium	CWE-248	Y	NATS Server: MQTT-over-WebSocket Path Can Crash WebSocket-Only JetStream Servers Before MQ
+2026-11-20	nats	GHSA-p3j5-5hrq-p75h	CVE-2026-58254	medium	CWE-863	-	nats-server Leaf node connections bypass Nats-Trace-Dest permission check
+2026-11-20	nats	GHSA-7qmq-8cc4-hxwg	CVE-2026-58209	medium	CWE-863	-	NATS Server MQTT retained messages and QoS replay bypass subscription deny rules
+2026-11-19	nats	GHSA-qrcv-3558-gj4f	CVE-2026-58213	high	CWE-74	-	NATS Server: MQTT SUBSCRIBE Protocol Injection via Leaf Node/Route Forwarding allows arbit
+2026-11-19	nats	GHSA-4g68-3pwx-5vfj	CVE-2026-58214	medium	CWE-863	-	NATS Server MQTT subscribe permission bypass exposes internal QoS 2 metadata
+2026-11-19	containerd	GHSA-vwhp-8p66-mq4f	CVE-2026-95839	high	CWE-248	Y	containerd image-triggered daemon crash via malformed digest in subject-annotated descript
+2026-11-09	kubeflow-pipelines	GHSA-rjr3-43j3-4q8g	CVE-2026-77596	critical	CWE-639,CWE-862	-	Kubeflow Pipelines API server lacks authorization for shared pipeline uploads
+2026-11-09	kubeflow-pipelines	GHSA-r4mx-2gr2-8277	CVE-2026-88985	medium	CWE-89	-	Kubeflow Pipelines: SQL injection through unvalidated pagination tokens in Kubeflow Pipeli
+2026-11-09	kubeflow-pipelines	GHSA-ghgh-57qv-h687	CVE-2026-88984	high	CWE-285,CWE-863	-	Kubeflow Pipelines: RBAC bypass on shared pipelines allows any authenticated user to delet
+2026-11-09	kubeflow-pipelines	GHSA-g3qx-frcg-j979	CVE-2026-88986	medium	CWE-79	-	Kubeflow Pipelines: Reflected XSS in the frontend pod information and events error respons
+2026-11-09	kubeflow-pipelines	GHSA-f7vj-6669-qvv4	CVE-2026-88983	medium	CWE-441,CWE-918	-	Kubeflow Pipelines — API server fetches a caller-supplied pipelineURL without host validat
+2026-11-09	kubeflow-pipelines	GHSA-2xwh-426q-42c5	CVE-2026-88982	medium	CWE-345,CWE-639	-	Kubeflow Pipelines: Cross-tenant execution-cache poisoning / output substitution via a nam
+2026-10-30	kubeflow-pipelines	GHSA-wg5q-x4j9-qm54	CVE-2026-118759	high	CWE-200,CWE-862	-	Kubeflow Pipelines: Run-log endpoint permits unauthorized access to pod logs
+2026-10-30	kubeflow-pipelines	GHSA-8fmv-6rg5-5924	CVE-2026-118761	high	CWE-409	-	Kubeflow Pipelines: Pipeline archive upload allows decompression bomb to exhaust server me
+2026-10-29	cert-manager	GHSA-8rvj-mm4h-c258	CVE-2026-62290	high	CWE-863	-	cert-manager: Direct ACME Challenge resources can bypass Issuer DNS01 solver policy and us
+2026-10-28	caddy	GHSA-8qx7-j2v2-x6q5	CVE-2026-55458	low	CWE-444	-	Caddy has an RFC 7230 §6.1 compliance issue / Hop-by-hop headers that leak through
+2026-10-27	compress	GHSA-fpmh-frq8-7rj8	CVE-2026-116591	high	CWE-190	Y	compress zstd: Panic on two-block frames
+2026-10-20	compress	GHSA-259r-337f-4rfw	CVE-2026-63209	high	CWE-190,CWE-787	Y	Compress/s2: Integer Overflow or Wraparound and Out-of-bounds Write in compress
+2026-10-16	go-coredns	GHSA-74w3-63xv-x9mv	CVE-2026-62994	low	CWE-248,CWE-755	Y	CoreDNS `k8s_external` headless AXFR can emit an empty transfer batch that panics the `tra
+2026-10-15	distribution	GHSA-685w-q87j-wqw3	CVE-2026-85747	medium	CWE-354	-	Distribution: Client `manifests.Get()` does not verify returned content against requested 
+2026-10-15	dgraph	GHSA-qj98-gp63-54xj	CVE-2026-102748	critical	CWE-306,CWE-862	-	Dgraph: Zero Unauthenticated HTTP Admin removeNode Denial of Service
+2026-10-15	containerd	GHSA-rp3h-jf77-q9p4	CVE-2026-95838	medium	CWE-400,CWE-407	Y	containerd: Unpack DoS via repeated opaque whiteouts
+2026-10-15	containerd	GHSA-p7v4-vr35-mj6f	CVE-2026-95837	high	CWE-269	-	containerd CRI plugin: Checkpoint restore bypasses destination security context
+2026-10-15	argo	GHSA-fmxq-cgp8-87wp	CVE-2026-77459	critical	CWE-863	-	Argo CD: AppProject destination-namespace and resource restrictions bypassed by PreDelete/
+2026-10-09	argo	GHSA-j6cw-g6p4-7hch	CVE-2026-55797	high	CWE-78	-	Argo CD repo-server command injection via crafted SSH repository SOCKS5 proxy URL
+2026-09-25	containerd	GHSA-pg57-6jwg-q645	CVE-2026-53493	medium	CWE-400,CWE-770,CWE-834	Y	Containerd has image-pull DoS via crafted OCI index graph amplification
+2026-09-24	cilium	GHSA-w7c2-w76w-5hmj	CVE-2026-56742	medium	CWE-862	-	Cilium: Namespaced HTTPRoutes can redirect traffic to other namespaces
+2026-09-22	kubeedge	GHSA-m3c6-2p7h-cfr3	CVE-2026-62182	high	CWE-78	-	KubeEdge: ConfigUpdateJob updateFields enables remote shell injection and code execution o
+2026-09-22	kubeedge	GHSA-gfw4-49f9-cp25	CVE-2026-62370	medium	CWE-789	Y	KubeEdge: Unbounded allocation in viaduct packer enables authenticated remote DoS against 
+2026-09-22	kubeedge	GHSA-9vm9-pqxx-x83v	CVE-2026-62369	high	CWE-22	-	KubeEdge: keadm DecompressTarGz path traversal enables arbitrary file write on Windows dur
+2026-09-22	kubeedge	GHSA-5jpj-293f-rhvj	CVE-2026-62371	high	CWE-78	-	KubeEdge: Command Injection in NodeUpgradeJob - RCE on edge nodes via v1alpha2 API
+2026-09-18	toolhive	GHSA-qg2g-g9w3-m5h8	CVE-2026-58197	high	CWE-284,CWE-306	-	ToolHive: containerized MCP servers can reach host services via host.docker.internal, enab
+2026-09-18	caddy	GHSA-j8px-rmrx-76h9	CVE-2026-77281	medium	CWE-94,CWE-178,CWE-770	Y	Caddy: rewrite placeholder re-expansion, unbounded body buffer DoS, and fileHidden case-se
+2026-09-17	skipper	GHSA-5gpm-rgj3-9q76	CVE-2026-86043	high	CWE-863	-	Skipper has OPA body-authz bypass: truncated_body mitigation fails open on chunked/HTTP-2 
+2026-09-17	go-coredns	GHSA-mrg3-qvqr-jw29	CVE-2026-82399	high	CWE-770	Y	CoreDNS: Unauthenticated memory exhaustion in custom transports
+2026-09-17	go-coredns	GHSA-9gm5-9rfh-m6vx	CVE-2026-86003	high	CWE-441	-	CoreDNS DoH/DoQ/gRPC bypass UPDATE rejection enforced on UDP/TCP
+2026-09-16	openfga	GHSA-g3pg-frfm-pr2m	CVE-2026-61709	medium	CWE-281,CWE-863	-	OpenFGA: ListUsers returns a deliberately-excluded user when a `but not` exclusion under a
+2026-09-09	containerd	GHSA-7jxh-36q5-gcqv	CVE-2026-53495	medium	CWE-400	Y	containerd: CRI ExecSync Goroutine Leak Leads to Node-Level Denial of Service
+2026-09-03	cilium	GHSA-fm8w-2m5w-9j7r	CVE-2026-56743	medium	CWE-863	-	Cilium may unexpectedly allow ingress traffic from the local namespace when a Kubernetes N
+2026-08-26	kyverno	GHSA-79gf-7frw-68m9	CVE-2026-54523	critical	CWE-862	-	Kyverno's NamespacedGeneratingPolicy generator.apply() namespace argument unvalidated -- b
+2026-08-20	dgraph	GHSA-rrwh-6jrq-wp5v	CVE-2026-54061	critical	CWE-306	-	Dgraph Alpha group stores can be replaced via unauthenticated external snapshot import
+2026-08-14	lima	GHSA-2j9v-p4xj-cjw2	CVE-2026-53657	high	CWE-276,CWE-668	-	Lima: An arbitrary user in a QEMU VM could gain the root privilege in the VM via the guest
+2026-08-07	go-git	GHSA-qgq7-7hm3-q39j	CVE-2026-71557	medium	CWE-22	-	go-git: Malicious reference names may modify files outside the reference storage
+2026-08-07	go-git	GHSA-hc8v-wwc9-vgxm	CVE-2026-71556	high	CWE-59	-	go-git: Worktree operations may follow symlinks
+2026-07-27	thrift-go	GHSA-8wv5-x4w7-5gww	CVE-2026-43871	high	CWE-835	Y	Apache Thrift Python, Go, PHP and Java bindings have an Infinite Loop
+2026-07-27	thrift-go	GHSA-6h9h-5c4r-fqgf	CVE-2026-48586	high	CWE-409	-	Apache Thrift: Improper Handling of Highly Compressed Data 
+2026-07-17	skipper	GHSA-cwxq-rc9x-2jvv	CVE-2026-54247	medium	CWE-770	Y	Skipper: Unbounded Request Body Read in Admission Webhook Causes Memory Exhaustion DoS
+2026-07-17	skipper	GHSA-8qqm-fp2q-v734	CVE-2026-65838	high	CWE-444	-	Skipper: Incomplete fix for CVE-2026-50197: an oversized body can bypass OPA deny-on-prese
+2026-07-17	skipper	GHSA-5587-2x54-jj6h	CVE-2026-54246	medium	CWE-306	-	Skipper's routesrv-no-auth component: All routesrv API Endpoints Lack Authentication
+2026-07-16	gateway	GHSA-wcrf-9vrr-854f	CVE-2026-53713	critical	CWE-20	Y	Envoy Gateway: Authentication Bypass via Improper Input Validation in EnvoyExtensionPolicy
+2026-07-16	gateway	GHSA-m2v6-2jmh-4c68	CVE-2026-53719	medium	CWE-476	Y	Envoy Gateway: Nil-dereference when SecurityPolicy targets TCPRoute without spec.authoriza
+2026-07-16	gateway	GHSA-h7pq-86h8-rp5x	CVE-2026-53717	medium	CWE-789	Y	Envoy Gateway: OCI layer extraction allocates make([]byte, h.Size) from untrusted tar head
+2026-07-16	gateway	GHSA-fcrp-7gc2-93g7	CVE-2026-53718	medium	CWE-862	-	Envoy Gateway custom backendRef cross-namespace ReferenceGrant bypass
+2026-07-16	gateway	GHSA-cxpq-8v7q-cg56	CVE-2026-53716	medium	CWE-789	Y	Envoy Gateway: Wasm HTTP fetch decompresses gzip without output-size limit
+2026-07-16	gateway	GHSA-8fv2-88gg-hm7q	CVE-2026-53715	medium	CWE-362	-	Envoy Gateway: Wasm cache ServeHTTP reads mappingPath2Cache without lock
+2026-07-16	gateway	GHSA-22xc-xg2r-9j7v	CVE-2026-53714	high	CWE-306	-	Envoy Gateway: xDS Control Plane Information Disclosure when operating in GatewayNamespace
+2026-07-15	toolhive	GHSA-pr64-jmmf-jp54	CVE-2026-58196	low	CWE-918	-	ToolHive: SSRF in remote MCP server authentication discovery (host-side, bypasses containe
+2026-07-15	toolhive	GHSA-pph6-vfjv-vpjw	CVE-2026-54450	low	CWE-918	-	ToolHive: SSRF guard misses IPv6 NAT64 ranges (64:ff9b::/96, 64:ff9b:1::/48), allowing met
+2026-07-09	gobgp	GHSA-gjrg-jjr3-56cm	CVE-2026-49837	medium	CWE-125	Y	GoBGP: BGP OPEN capability parser may read capability values outside declared CapLen bound
+2026-07-09	gobgp	GHSA-frrj-87jh-2772	CVE-2026-49838	medium	CWE-129	Y	GoBGP confederation validation panics on empty AS_PATH attribute
+2026-07-08	skipper	GHSA-659f-rgp5-w4wf	CVE-2026-50197	high	CWE-444	-	Skipper: opaAuthorizeRequestWithBody filter bypasses OPA policy on Transfer-Encoding — chu
+2026-07-06	cilium	GHSA-q6h5-q3q6-f87x	CVE-2026-53935	medium	CWE-601	-	CiliumLocalRedirectPolicy addressMatcher allows cross-namespace service traffic hijacking 
+2026-07-06	cilium	GHSA-3fcv-jvfp-m4q9	CVE-2026-49445	critical	CWE-862	-	Cilium vulnerable to sensitive information disclosure and cluster disruption via local Env
+2026-06-30	timestamp-authority	GHSA-9c54-x2g4-v92j	CVE-2026-49835	medium	CWE-770	Y	Sigstore Timestamp Authority has OOM due to unbounded metric label cardinality
+2026-06-29	dgraph	GHSA-q2m9-6jp9-c6mc	CVE-2026-44840	high	CWE-943	-	Dgraph Vulnerable to DQL Injection via checkUserPassword GraphQL Query
+2026-06-26	kubevirt	GHSA-6f2p-2qg2-qqch	CVE-2026-13322	low	CWE-770	Y	KubeVirt downward metrics virtio-serial server vulnerable to unbounded memory consumption
+2026-06-25	rekor	GHSA-47q9-m4ww-924m	CVE-2026-48702	high	CWE-770	Y	Rekor has an OOM Condition due to Unbounded gzip Decompression in Alpine APK Parsing Logic
+2026-06-22	runc	GHSA-xjvp-4fhw-gc47	CVE-2026-41579	medium	CWE-61	-	runc: Malicious image with /dev symlink can trigger limited host filesystem integrity viol
+2026-06-19	openfga	GHSA-hcxc-wf8j-23hv	CVE-2026-55689	medium	CWE-287	-	OpenFGA: OIDC audience validation skipped when --authn-oidc-audience is unset
+2026-06-19	hugo	GHSA-r46f-3rpw-hxrv	-	high	CWE-918	-	Hugo: security.http.urls deny rules bypassed by alternate IPv4 encodings (SSRF)
+2026-06-19	hugo	GHSA-q76j-gcg9-vxc6	-	medium	CWE-79	-	Hugo: XSS via unescaped code-fence language in default code block renderer
+2026-06-19	hugo	GHSA-c3wq-j5vh-68rc	-	medium	CWE-59	-	Hugo: Symlink confinement bypass in os.ReadFile
+2026-06-19	crossplane	GHSA-wfqx-gjrf-g28r	-	critical	CWE-345,CWE-367	-	Crossplane: Signature verification TOCTOU allows installing unverified package content via
+2026-06-19	containerd	GHSA-xhf5-7wjv-pqxp	CVE-2026-53488	high	CWE-74	-	containerd CRI — image-config `LABEL` flows to restart-monitor `binary://` logger: host-ro
+2026-06-19	containerd	GHSA-rgh6-rfwx-v388	CVE-2026-53489	high	CWE-61	-	Arbitrary host CRI log file read via symlink following in CRI checkpoint restore
+2026-06-19	containerd	GHSA-jpcc-p29g-p8mq	CVE-2026-47262	medium	CWE-400	Y	containerd image-triggered runtime DoS via unbounded group parsing
+2026-06-19	containerd	GHSA-cvxm-645q-p574	CVE-2026-50195	medium	CWE-345,CWE-829	-	containerd: CRI checkpoint import allows local image tag poisoning
+2026-06-19	containerd	GHSA-33vj-92qq-66hc	CVE-2026-53492	high	CWE-20,CWE-863	Y	containerd CRI checkpoint restore CDI annotation smuggling
+2026-06-18	opentelemetry-collector-contrib	GHSA-w5cv-pw74-4rxc	CVE-2026-55701	medium	CWE-863	-	opentelemetry-collector-contrib: githubreceiver silently ignores configured required_heade
+2026-06-18	opentelemetry-collector-contrib	GHSA-4jvg-4jfx-fmhc	CVE-2026-47256	medium	CWE-22,CWE-74	-	opentelemetry-collector-contrib sentryexporter: Path traversal in Sentry exporter via atta
+2026-06-18	openfga	GHSA-cf98-j28v-49v6	CVE-2026-55170	low	CWE-178	-	OpenFGA Improper Policy Enforcement
+2026-06-17	gitea	GHSA-j5r2-4c8j-xc3m	CVE-2026-25779	medium	CWE-601	-	Gitea: Open Redirect via redirect_to
+2026-06-16	hugo	GHSA-vxgm-5rmg-5w8g	CVE-2026-50134	medium	CWE-918	-	Hugo: security.http.urls allow-list bypass via HTTP redirects
+2026-06-16	hugo	GHSA-fw87-fv5r-9fpw	CVE-2026-50135	medium	CWE-59	-	Hugo: Symlink confinement bypass in resources.Get
+2026-06-16	hugo	GHSA-c54g-xjwj-8g82	CVE-2026-50133	medium	CWE-79	-	Hugo: XSS via text/html content files
+2026-06-16	caddy	GHSA-vcc4-2c75-vc9v	CVE-2026-52846	medium	CWE-116	-	Caddy: stripHTML template function bypass
+2026-06-16	caddy	GHSA-qrp7-cvwr-j2c6	CVE-2026-52844	high	CWE-22,CWE-284	-	Caddy: Windows `file_server` path authorization bypass via encoded backslash
+2026-06-16	caddy	GHSA-f59h-q822-g45g	CVE-2026-52845	high	CWE-287,CWE-290,CWE-444	-	Caddy: FastCGI header normalization bypass in `forward_auth copy_headers`
+2026-06-12	go-attestation	GHSA-9r4w-jg96-92mv	CVE-2026-12681	high	CWE-20,CWE-1285	Y	Go-Attestation: Hash injection into trusted measurement list via unskipped SignatureHeader
+2026-06-11	openfga	GHSA-8396-jffm-qx4w	CVE-2026-48096	medium	CWE-345,CWE-668	-	OpenFGA has cache-key delimiter injection in shared-iterator and v2 iterator that caches e
+2026-06-03	quic-go	GHSA-vvgj-x9jq-8cj9	CVE-2026-40898	medium	CWE-770	Y	quic-go: HTTP/3 QPACK Trailer Expansion Memory Exhaustion 
+2026-06-03	gobgp	GHSA-pw7p-7fqv-hpj8	CVE-2026-37462	high	CWE-190	Y	GoBGP: Integer underflow in the BGPUpdate.DecodeFromBytes function
+2026-05-29	go-git	GHSA-w5pp-99ch-qj29	-	medium	CWE-400	Y	go-git: Malformed Git object data may cause panics or resource exhaustion
+2026-05-21	containerd	GHSA-fqw6-gf59-qr4w	CVE-2026-46680	high	CWE-269,CWE-843	-	containerd user ID handling bypass allows runAsNonRoot evasion
+2026-05-19	go-git	GHSA-m7cr-m3pv-hgrp	CVE-2026-45570	low	CWE-116	-	go-git: Improper single-quote escaping in go-git SSH transport
+2026-05-19	go-git	GHSA-crhj-59gh-8x96	CVE-2026-45571	medium	CWE-22	-	go-git: Crafted repositories may modify main and submodule .git directories
+2026-05-19	caddy	GHSA-x5w9-xh9r-mvfc	CVE-2026-45692	medium	CWE-187,CWE-863	-	Caddy: Remote Admin Authorization Bypass in `/config` API via Array Index Normalization
+2026-05-19	caddy	GHSA-wwhq-w58m-w29c	-	medium	CWE-917	-	Caddy CVE-2026-30852 Fix Bypass
+2026-05-19	caddy	GHSA-gx7w-56w6-g48x	-	medium	CWE-863	-	Caddy: Remote Admin Authorization Bypass on PKI Endpoints via Prefix-Based Path Matching
+2026-05-19	argo	GHSA-rg3g-4rw9-gqrp	CVE-2026-45737	medium	CWE-200,CWE-212	-	Argo CD: Kubernetes Secret Extraction via ArgoCD ServerSideDiff via sensitive annotations
+2026-05-19	argo	GHSA-h98r-wv3h-fr38	CVE-2026-45738	high	CWE-79	-	Argo CD: Stored XSS in application link annotations enables developer-to-admin privilege e
+2026-05-18	moby	GHSA-x86f-5xw2-fm2r	CVE-2026-41567	high	CWE-427	-	Docker: `PUT /containers/{id}/archive` executes container binary on the host
+2026-05-18	moby	GHSA-vp62-88p7-qqf5	CVE-2026-41568	medium	CWE-61,CWE-81,CWE-367	-	Docker: Race condition in docker cp allows creation of arbitrary empty files on the host v
+2026-05-18	moby	GHSA-rg2x-37c3-w2rh	CVE-2026-42306	high	CWE-61,CWE-367	-	Docker: Race condition in docker cp allows bind mount redirection to host path
+2026-05-18	caddy	GHSA-m675-2p33-xv9g	CVE-2026-45135	high	CWE-20,CWE-176,CWE-178	Y	Caddy: Unsafe Unicode Handling in FastCGI splitPos Allows Execution of Non-PHP Files
+2026-05-11	go-git	GHSA-389r-gv7p-r3rp	CVE-2026-45022	high	CWE-180,CWE-345	-	go-git's improper parsing of specially crafted objects may lead to inconsistent interpreta
+2026-05-07	argo	GHSA-3v3m-wc6v-x4x3	CVE-2026-42880	critical	CWE-200,CWE-212	-	ArgoCD ServerSideDiff is vulnerable to Kubernetes Secret Extraction
+2026-05-06	opentelemetry-collector-contrib	GHSA-pjv4-3c63-699f	CVE-2026-42602	high	CWE-208,CWE-287,CWE-290,CWE-294,CWE-347	-	opentelemetry-collector-contrib's azureauthextension Authenticate method does not validate
+2026-05-06	hugo	GHSA-x597-9fr4-5857	CVE-2026-44301	medium	CWE-22	-	Hugo's Node tool execution allows file system access outside the project directory
+2026-05-05	prometheus	GHSA-wg65-39gg-5wfj	CVE-2026-42151	high	CWE-200,CWE-256,CWE-312	-	Prometheus Azure AD remote write OAuth client secret exposed via config API
+2026-05-05	prometheus	GHSA-fw8g-cg8f-9j28	CVE-2026-44903	medium	CWE-79	-	Prometheus vulnerable to stored XSS via crafted histogram bucket label values in the old w
+2026-05-05	prometheus	GHSA-8rm2-7qqf-34qm	CVE-2026-42154	high	CWE-400,CWE-789	Y	Prometheus: Remote read endpoint allows denial of service via crafted snappy payload
+2026-05-05	gobgp	GHSA-p3w2-64xm-833j	CVE-2026-42285	high	CWE-476	Y	GoBGP has a panic in AdjRib.Update via malformed BGP Update message (Nil Pointer Dereferen
+2026-05-04	gobgp	GHSA-wmvj-f67g-qg4g	CVE-2026-37461	high	CWE-125	Y	GoBGP has an out-of-bounds read in the ParseIP6Extended function
+2026-05-04	gobgp	GHSA-w88c-9vg8-cmq8	CVE-2026-7737	medium	CWE-119	-	GoBGP has Improper Restriction of Operations within the Bounds of a Memory Buffer
+2026-05-04	gobgp	GHSA-vm3g-8xwv-mxfp	CVE-2026-7734	medium	CWE-404	-	GoBGP has an Improper Resource Shutdown or Release
+2026-05-04	gobgp	GHSA-hj4w-qr9j-c4cf	CVE-2026-7736	medium	CWE-191	Y	GoBGP has an Integer Underflow Issue
+2026-05-04	distribution	GHSA-6pjf-3r9x-m592	CVE-2026-41888	medium	CWE-863	-	Distribution's tag deletion bypasses `storage.delete.enabled` configuration
+2026-04-29	gobgp	GHSA-8rxh-r2p6-7f2q	CVE-2026-41643	high	CWE-129	Y	GoBGP has Remote Denial of Service (Panic) in UpdatePathAttrs4ByteAs via Malformed BGP UPD
+2026-04-29	gobgp	GHSA-7235-89m6-f4px	CVE-2026-41642	high	CWE-476	Y	GoBGP has Remote Denial of Service (Panic) via Malformed Well-known Path Attribute
+2026-04-28	thrift-go	GHSA-wf45-q9ch-q8gh	CVE-2026-41602	high	CWE-190	Y	Apache Thrift TFramedTransport Go language implementation has an Integer Overflow or Wrapa
+2026-04-28	go-coredns	GHSA-vp29-5652-4fw9	CVE-2026-35579	high	CWE-287	-	CoreDNS has TSIG authentication bypass on gRPC and QUIC transports
+2026-04-28	go-coredns	GHSA-qhmp-q7xh-99rh	CVE-2026-33190	high	CWE-287,CWE-303	-	CoreDNS has TSIG authentication bypass on DoT, DoH, DoH3, DoQ, and gRPC
+2026-04-28	go-coredns	GHSA-h8mm-c463-wjq3	CVE-2026-33489	high	CWE-862,CWE-863	-	CoreDNS' transfer stanza selection uses lexicographic compare (subzone ACL bypass)
+2026-04-28	go-coredns	GHSA-63cw-r7xf-jmwr	CVE-2026-32936	high	CWE-400	Y	CoreDNS DoH GET oversized dns= query parameter causes pre-validation CPU and memory amplif
+2026-04-28	go-coredns	GHSA-2wpx-qpw2-g5h5	CVE-2026-32934	high	CWE-770	Y	CoreDNS' DoQ worker pool does not bound stream backlog
+2026-04-25	cilium	GHSA-gj49-89wh-h4gj	CVE-2026-41520	high	CWE-200,CWE-312	-	Cillium exposes sensitive information included in the cilium-bugtool debug archive
+2026-04-24	kyverno	GHSA-fpjq-c37h-cqcv	CVE-2026-41485	high	CWE-617	Y	Kyverno Controller Denial of Service via forEach Mutation Panic
+2026-04-24	dgraph	GHSA-x92x-px7w-4gx4	CVE-2026-41328	critical	CWE-943	-	Dgraph: Pre-Auth Full Database Exfiltration via DQL Injection in NQuad Lang Field
+2026-04-24	dgraph	GHSA-vvf7-6rmr-m29q	CVE-2026-41492	critical	CWE-200	-	Dgraph: Unauthenticated Admin Token Disclosure Leading to Authentication Bypass via /debug
+2026-04-24	dgraph	GHSA-mrxx-39g5-ph77	CVE-2026-41327	critical	CWE-943	-	Dgraph: Pre-Auth Full Database Exfiltration via DQL Injection in Upsert Condition Field
+2026-04-22	openfga	GHSA-57j5-qwp2-vqp6	CVE-2026-41131	medium	CWE-706,CWE-863	-	OpenFGA has Improper Policy Enforcement
+2026-04-17	go-git	GHSA-3xc5-wrhm-f963	CVE-2026-41506	medium	CWE-522	-	go-git: Credential leak via cross-host redirect in smart HTTP transport
+2026-04-17	dapr	GHSA-85gx-3qv6-4463	CVE-2026-41491	high	CWE-22,CWE-284	-	Dapr: Service Invocation path traversal ACL bypass
+2026-04-16	kyverno	GHSA-f9g8-6ppc-pqq4	CVE-2026-41323	high	CWE-200,CWE-918	-	Kyverno: ServiceAccount token leaked to external servers via apiCall service URL
+2026-04-16	kyverno	GHSA-cvq5-hhx3-f99p	CVE-2026-41068	high	CWE-863	-	Kyverno: Cross-Namespace Read Bypasses RBAC Isolation (CVE-2026-22039 Incomplete Fix)
+2026-04-16	kyverno	GHSA-8wfp-579w-6r25	-	high	CWE-200,CWE-522	-	Kyverno apiCall automatically forwards ServiceAccount token to external endpoints (credent
+2026-04-16	dgraph	GHSA-95mq-xwj4-r47p	CVE-2026-40173	critical	CWE-200,CWE-215,CWE-522	-	Dgraph: Unauthenticated /debug/pprof/cmdline discloses admin auth token, enabling unauthor
+2026-04-14	timestamp-authority	GHSA-xm5m-wgh2-rrg3	CVE-2026-39984	medium	CWE-295	-	Sigstore Timestamp Authority has Improper Certificate Validation in verifier
+2026-04-14	oxia	GHSA-pm7q-rjjx-979p	CVE-2026-40945	high	CWE-532	-	Oxia exposes bearer token in debug log messages on authentication failure
+2026-04-14	oxia	GHSA-fhvp-9hcj-6m33	CVE-2026-40946	critical	CWE-287	-	Oxia has an OIDC token audience validation bypass via SkipClientIDCheck
+2026-04-14	oxia	GHSA-7jrq-q4pq-rhm6	CVE-2026-40944	high	CWE-295	-	Oxia's TLS CA certificate chain validation fails with multi-certificate PEM bundles
+2026-04-14	oxia	GHSA-5gqc-qhrj-9xw8	CVE-2026-40943	high	CWE-362	-	Oxia affected by server crash via race condition in session heartbeat handling
+2026-04-14	kyverno	GHSA-rggm-jjmc-3394	CVE-2026-4789	high	CWE-918	-	Kyverno has SSRF via CEL http.Get/http.Post in NamespacedValidatingPolicy allows cross-nam
+2026-04-14	kyverno	GHSA-qr4g-8hrp-c4rw	-	high	CWE-918	-	Kyverno has unrestricted outbound requests in Kyverno apiCall enabling SSRF
+2026-04-14	kyverno	GHSA-q93q-v844-jrqp	CVE-2026-40868	high	CWE-441,CWE-922	-	kyverno apicall servicecall implicit bearer token injection leaks kyverno serviceaccount t
+2026-04-14	kyverno	GHSA-fmqp-4wfc-w3v7	-	high	CWE-918	-	Kyverno APICall SSRF Vulnerability Leading to Multi-Tenant Isolation Breach
+2026-04-13	prometheus	GHSA-vffh-x6r8-xx99	CVE-2026-40179	medium	CWE-79	-	Prometheus has Stored XSS via metric names and label values in Prometheus web UI tooltips 
+2026-04-10	juju	GHSA-w5fq-8965-c969	CVE-2026-5412	critical	CWE-285	-	Juju: CloudSpec method leaking cloud credentials
+2026-04-10	juju	GHSA-7m55-2hr4-pw78	CVE-2026-5774	medium	CWE-362	-	Juju: In-Memory Token Store for Discharge Tokens Lacks Concurrency Safety and Persistence
+2026-04-08	openfga	GHSA-68m9-983m-f3v5	CVE-2026-40293	medium	CWE-200	-	OpenFGA: Unauthenticated playground endpoint discloses preshared API key in HTML response
+2026-04-08	mercure	GHSA-hwr4-mq23-wcv5	CVE-2026-39972	high	CWE-1289	-	mercure has Topic Selector Cache Key Collision
+2026-04-08	cosign	GHSA-w6c6-c85g-mmv6	CVE-2026-39395	medium	CWE-754	Y	Cosign's verify-blob-attestation reports false positive when payload parsing fails
+2026-04-07	openfga	GHSA-jwvj-g8pc-cx45	CVE-2026-34972	medium	CWE-863	-	OpenFGA's BatchCheck within-request deduplication produces incorrect authorization decisio
+2026-04-06	distribution	GHSA-f2g3-hh2r-cwgc	CVE-2026-35172	high	CWE-284	-	Distribution: stale blob access resurrection via repo-scoped redis descriptor cache invali
+2026-04-06	distribution	GHSA-3p65-76g6-3w7r	CVE-2026-33540	high	CWE-918	-	Distribution affected by pull-through cache credential exfiltration via www-authenticate b
+2026-04-03	juju	GHSA-j6f6-jp3p-53mw	CVE-2025-68152	medium	CWE-863	-	Juju: Read All Controller Logs From Compromised Workload
+2026-04-03	juju	GHSA-245v-p8fj-vwm2	CVE-2025-68153	high	CWE-863	-	Juju has a resource poisoning vulnerability
+2026-04-03	hugo	GHSA-mcv8-8m8x-48pg	CVE-2026-35166	medium	CWE-79	-	Hugo: Certain markdown links are not properly escaped
+2026-04-02	juju	GHSA-gvrj-cjch-728p	CVE-2026-4370	critical	CWE-287,CWE-295,CWE-296	-	Juju has Improper TLS Client/Server authentication and certificate verification on Databas
+2026-04-02	dgraph	GHSA-p5rh-vmhp-gvcw	CVE-2026-34976	critical	CWE-862	-	Dgraph: Pre-Auth Database Overwrite + SSRF + File Read via restoreTenant Missing Authoriza
+2026-03-30	kyverno	GHSA-qqrv-2hch-83q4	-	medium	CWE-918	-	Duplicate Advisory: Kyverno is vulnerable to server-side request forgery (SSRF)
+2026-03-30	go-git	GHSA-jhf3-xxhw-2wpp	CVE-2026-34165	medium	CWE-191,CWE-770	Y	go-git: Maliciously crafted idx file can cause asymmetric memory consumption
+2026-03-30	go-git	GHSA-gm2x-2g9h-ccm8	CVE-2026-33762	low	CWE-129	Y	go-git missing validation decoding Index v4 files leads to panic
+2026-03-27	moby	GHSA-x744-4wpc-v9h2	CVE-2026-34040	high	CWE-288,CWE-863	-	Moby has AuthZ plugin bypass when provided oversized request bodies
+2026-03-27	moby	GHSA-pxq6-2prw-chj9	CVE-2026-33997	medium	CWE-193	-	Moby has an Off-by-one error in its plugin privilege validation
+2026-03-26	openfga	GHSA-h6c8-cww8-35hf	CVE-2026-33729	medium	CWE-20,CWE-345,CWE-1289	Y	OpenFGA has an Authorization Bypass through cached keys
+2026-03-26	cilium	GHSA-hxv8-4j4r-cqgv	CVE-2026-33726	medium	CWE-284,CWE-863	-	Cilium L7 proxy may bypass Kubernetes NetworkPolicy for same-node traffic
+2026-03-25	nats	GHSA-pq2q-rcw4-3hr6	CVE-2026-27889	high	CWE-190	Y	NATS: Pre-auth remote server crash via WebSocket frame length overflow in wsRead
+2026-03-24	nats	GHSA-x6g4-f6q3-fqvv	CVE-2026-33247	high	CWE-215	-	NATS credentials are exposed in monitoring port via command-line argv
+2026-03-24	nats	GHSA-vprv-35vv-q339	CVE-2026-33218	high	CWE-20	Y	NATS has pre-auth server panic via leafnode handling
+2026-03-24	nats	GHSA-v722-jcv5-w7mc	CVE-2026-33216	high	CWE-256	-	NATS has MQTT plaintext password disclosure
+2026-03-24	nats	GHSA-pwx7-fx9r-hr4h	CVE-2026-33223	medium	CWE-290	-	NATS Server: Incomplete Stripping of Nats-Request-Info Header Allows Identity Spoofing
+2026-03-24	nats	GHSA-jxxm-27vp-c3m5	CVE-2026-33217	high	CWE-863	-	NATS allows MQTT clients to bypass ACL checks
+2026-03-24	nats	GHSA-fcjp-h8cc-6879	CVE-2026-33215	medium	CWE-287	-	NATS is vulnerable to MQTT hijacking via Client ID
+2026-03-24	nats	GHSA-9983-vrx2-fg9c	CVE-2026-33222	medium	CWE-285	-	NATS JetStream has an authorization bypass through its Management API
+2026-03-24	nats	GHSA-8r68-gvr4-jh7j	CVE-2026-33219	medium	CWE-770	Y	NATS  is vulnerable to pre-auth DoS through WebSockets client service
+2026-03-24	nats	GHSA-8m2x-3m6q-6w8j	CVE-2026-33249	medium	CWE-863	-	NATS: Message tracing can be redirected to arbitrary subject
+2026-03-24	nats	GHSA-55h8-8g96-x4hj	CVE-2026-33246	medium	CWE-287,CWE-290	-	NATS: Leafnode connections allow spoofing of Nats-Request-Info identity headers
+2026-03-24	nats	GHSA-52jh-2xxh-pwh6	CVE-2026-29785	high	CWE-476	Y	NATS Server panic via malicious compression on leafnode port
+2026-03-24	nats	GHSA-3f24-pcvm-5jqc	CVE-2026-33248	medium	CWE-287,CWE-295	-	NATS has mTLS verify_and_map authentication bypass via incorrect Subject DN matching
+2026-03-19	juju	GHSA-gfgr-6hrj-85ww	CVE-2026-32691	medium	CWE-708	-	Juju affected by timing ownership claim attack on new external back-end secrets
+2026-03-19	juju	GHSA-89x7-5m5m-mcmm	CVE-2026-32692	high	CWE-285	-	Juju has unauthorized update of out-of-scope Vault secrets
+2026-03-19	juju	GHSA-5cj2-rqqf-hx9p	CVE-2026-32694	medium	CWE-343	-	Juju affected by Confused Deputy IDOR attack via Predictable user specified ID in Juju Sec
+2026-03-19	juju	GHSA-439w-v2p7-pggc	CVE-2026-32693	high	CWE-284	-	Juju has unauthorized access to out-of-scope Kubernetes secrets
+2026-03-18	jsonparser	GHSA-6g7g-w4f8-9c9x	CVE-2026-32285	high	CWE-125,CWE-129	Y	github.com/buger/jsonparser has a denial of service vulnerability
+2026-03-16	gobgp	GHSA-4p9m-8gc4-rw2h	CVE-2026-30405	high	CWE-400	Y	GoBGP vulnerable to a denial of service via the NEXT_HOP path attribute
+2026-03-06	go-coredns	GHSA-h75p-j8xm-m278	CVE-2026-26018	high	CWE-337	-	CoreDNS Loop Detection Denial of Service Vulnerability
+2026-03-06	go-coredns	GHSA-c9v3-4pv7-87pr	CVE-2026-26017	high	CWE-367	-	CoreDNS ACL Bypass
+2026-03-06	caddy	GHSA-m2w3-8f23-hxxf	CVE-2026-30852	medium	CWE-74,CWE-200	-	Caddy's vars_regexp double-expands user input, leaking env vars and files
+2026-03-06	caddy	GHSA-7r4p-vjf4-gxv4	CVE-2026-30851	high	CWE-287,CWE-345	-	Caddy forward_auth copy_headers Does Not Strip Client-Supplied Headers, Allowing Identity 
+2026-02-25	openkruise	GHSA-9fj4-3849-rv9g	CVE-2026-24005	low	CWE-918	-	OpenKruise PodProbeMarker is Vulnerable to SSRF via Unrestricted Host Field
+2026-02-24	nats	GHSA-qrvq-68c2-7grw	CVE-2026-27571	medium	CWE-409,CWE-770	Y	nats-server websockets are vulnerable to pre-auth memory DoS
+2026-02-24	caddy	GHSA-x76f-jf84-rqj8	CVE-2026-27588	high	CWE-178	-	Caddy: MatchHost becomes case-sensitive for large host lists (>100), enabling host-based r
+2026-02-24	caddy	GHSA-hffm-g8v7-wrv7	CVE-2026-27586	high	CWE-755	-	Caddy: mTLS client authentication silently fails open when CA certificate file is missing 
+2026-02-24	caddy	GHSA-g7pc-pc7g-h8jh	CVE-2026-27587	high	CWE-178	-	Caddy: MatchPath %xx (escaped-path) branch skips case normalization, enabling path-based r
+2026-02-24	caddy	GHSA-879p-475x-rqh2	CVE-2026-27589	medium	CWE-352	-	Caddy is vulnerable to cross-origin config application via local admin API /load 
+2026-02-24	caddy	GHSA-5r3v-vc8m-m96g	CVE-2026-27590	high	CWE-20	Y	Caddy: Unicode case-folding length expansion causes incorrect split_path index in FastCGI 
+2026-02-24	caddy	GHSA-4xrr-hq4w-6vf4	CVE-2026-27585	medium	CWE-20	Y	Caddy: Improper sanitization of glob characters in file matcher may lead to bypassing secu
+2026-02-19	cosign	GHSA-wfqv-66vq-46rm	CVE-2026-24122	low	CWE-295	-	Cosign considered signatures valid with expired intermediate certificates when transparenc
+2026-02-19	cilium	GHSA-5r23-prx4-mqg3	CVE-2026-26963	medium	CWE-863	-	Cilium may not enforce host firewall policies when Native Routing, WireGuard and Node Encr
+2026-02-18	go-ethereum	GHSA-m6j8-rg6r-7mv8	CVE-2026-26315	medium	CWE-203	-	Go Ethereum Improperly Validates the ECIES Public Key in RLPx Handshake
+2026-02-18	go-ethereum	GHSA-689v-6xwf-5jf3	CVE-2026-26313	medium	CWE-770	Y	Go Ethereum affected by DoS via malicious p2p message
+2026-02-18	go-ethereum	GHSA-2gjw-fg97-vg3r	CVE-2026-26314	high	CWE-20	Y	Go Ethereum affected by DoS via malicious p2p message
+2026-02-10	go-git	GHSA-37cx-329c-33x3	CVE-2026-25934	medium	CWE-354	-	go-git improperly verifies data integrity values for .idx and .pack files
+2026-02-05	openfga	GHSA-jq9f-gm9w-rwm9	CVE-2026-24851	medium	CWE-863	-	OpenFGA Improper Policy Enforcement
+2026-02-02	cert-manager	GHSA-gx3x-vq4p-mhhv	CVE-2026-25518	medium	CWE-129,CWE-704	Y	cert-manager-controller DoS via Specially Crafted DNS Response
+2026-01-29	juju	GHSA-j477-6vpg-6c8x	CVE-2026-1237	low	CWE-347	-	Juju has broken CMR authorization
+2026-01-27	kyverno	GHSA-r2rj-wwm5-x6mq	CVE-2026-23881	high	CWE-770	Y	Kyverno Denial of Service via Context Variable Amplification in Policy Engine
+2026-01-27	kyverno	GHSA-8p9x-46gm-qfx2	CVE-2026-22039	critical	CWE-269,CWE-918	-	Kyverno Cross-Namespace Privilege Escalation via Policy apiCall
+2026-01-26	skipper	GHSA-mxxc-p822-2hx9	CVE-2026-24470	high	CWE-441,CWE-918	-	Skipper Ingress Controller Allows Unauthorized Access to Internal Services via ExternalNam
+2026-01-23	tendermint	GHSA-c32p-wcqj-j677	-	high	CWE-703	Y	CometBFT has inconsistencies between how commit signatures are verified and how block time
+2026-01-23	gitea	GHSA-rw22-5hhq-pfpf	CVE-2026-20750	medium	CWE-284	-	Gitea does not properly validate project ownership in organization project operations
+2026-01-23	gitea	GHSA-qqgv-v353-cv8p	CVE-2026-20904	medium	CWE-284	-	Gitea does not properly validate ownership when toggling OpenID URI visibility
+2026-01-23	gitea	GHSA-j8xr-c56q-m8jj	CVE-2026-20883	low	CWE-284	-	Gitea improperly exposes issue titles and repository names through previously started stop
+2026-01-23	gitea	GHSA-9cgq-wp42-4rpq	CVE-2026-20888	medium	CWE-284	-	Gitea does not properly verify authorization when canceling scheduled auto-merges via the 
+2026-01-23	gitea	GHSA-4xx9-vc8v-87hv	CVE-2026-20912	medium	CWE-284	-	Gitea does not properly validate repository ownership when linking attachments to releases
+2026-01-23	gitea	GHSA-393c-qgvj-3xph	CVE-2026-20897	medium	CWE-284	-	Gitea does not properly validate repository ownership when deleting Git LFS locks
+2026-01-23	gitea	GHSA-2vgv-hgv4-22mh	CVE-2026-20800	low	CWE-200	-	Gitea improperly exposes issue and pull request titles
+2026-01-22	sigstore	GHSA-fcv2-xgw5-pqxf	CVE-2026-24137	medium	CWE-22	-	sigstore legacy TUF client allows for arbitrary file writes with target cache path travers
+2026-01-22	rekor	GHSA-4c4x-jm2x-pf9j	CVE-2026-24117	medium	CWE-918	-	Rekor affected by Server-Side Request Forgery (SSRF) via provided public key URL
+2026-01-22	rekor	GHSA-273p-m2cw-6833	CVE-2026-23831	medium	CWE-476	Y	Rekor's COSE v0.0.1 entry type nil pointer dereference in Canonicalize via empty Message
+2026-01-16	skipper	GHSA-cc8m-98fm-rc9g	CVE-2026-23742	high	CWE-94,CWE-250,CWE-522	-	Skipper is vulnerable to arbitrary code execution through lua filters
+2026-01-13	go-ethereum	GHSA-mr7q-c9w9-wh4h	CVE-2026-22862	high	CWE-20	Y	go-ethereum is vulnerable to DoS via malicious p2p message affecting a vulnerable node
+2026-01-13	go-ethereum	GHSA-mq3p-rrmp-79jg	CVE-2026-22868	high	CWE-20,CWE-400	Y	go-ethereum is vulnerable to high CPU usage leading to DoS via malicious p2p message
+2026-01-13	gateway	GHSA-xrwg-mqj6-6m22	CVE-2026-22771	high	CWE-94	-	Envoy Extension Policy lua scripts injection causes arbitrary command execution
+2026-01-13	cosign	GHSA-whqx-f9j3-ch6m	CVE-2026-22703	medium	CWE-345	-	Cosign verification accepts any valid Rekor entry under certain conditions
+2026-01-08	go-coredns	GHSA-527x-5wrf-22m2	CVE-2025-68151	medium	CWE-770	Y	CoreDNS gRPC/HTTPS/HTTP3 servers lack resource limits, enabling DoS via unbounded connecti
+2026-01-06	kyverno	GHSA-gg4x-fgg2-h9w9	-	critical	CWE-284	-	Bypassing Kyverno Policies via Double Policy Exceptions
+2025-12-16	expr	GHSA-cfpf-hrx2-8rv6	CVE-2025-68156	high	CWE-770	Y	Expr has Denial of Service via Unbounded Recursion in Builtin Functions
+2025-12-11	quic-go	GHSA-g754-hx8w-x2g6	CVE-2025-64702	medium	CWE-770	Y	quic-go HTTP/3 QPACK Header Expansion DoS
+2025-12-05	timestamp-authority	GHSA-4qg8-fj49-pxjh	CVE-2025-66564	high	CWE-405	-	Sigstore Timestamp Authority allocates excessive memory during request parsing
+2025-12-01	cilium	GHSA-38pp-6gcp-rqvm	CVE-2025-64715	medium	CWE-284	-	Cilium with misconfigured toGroups in policies can lead to unrestricted egress traffic
